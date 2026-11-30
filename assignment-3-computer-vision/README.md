@@ -1,4 +1,4 @@
-# Assignment 3 — Computer Vision
+# Assignment 3: Computer Vision
 
 Completed notebooks and Python implementations for course 83551.
 
